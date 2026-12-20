@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.bozhouDev/screenplay-kit",
   "title": "Screenplay Kit MCP",
-  "description": "Zero-AI-cost deterministic screenplay parser (.fdx/.fountain/.pdf/.txt), converter, Hollywood 1/8th-page calculator, shoot report, 4-color stripboard scheduler, Cast DOOD, and OSBS v1.0 validator.",
+  "description": "Deterministic screenplay parser (.fdx/.fountain/.pdf), 1/8th-page, stripboard & Cast DOOD server.",
   "version": "0.1.0",
   "websiteUrl": "https://bozhoudev.github.io/screenplay-kit/en/mcp/",
   "repository": {
