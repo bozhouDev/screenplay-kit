@@ -1,5 +1,7 @@
 # @screenplay-kit/mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bozhoudev-screenplay-kit-f12df134/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bozhoudev-screenplay-kit-f12df134)
+
 Zero-AI-cost, 100% local deterministic Model Context Protocol (MCP) server for film pre-production. Connects Claude Code, Claude Desktop, Cursor, Codex, and Antigravity to `.fdx`, `.fountain`, text `.pdf`, and `.txt` screenplay parsing, format conversion, Hollywood 1/8th-page math, Shoot Reports, 4-color Stripboard optimization, Cast DOOD, and OSBS v1.0 schema validation.
 
 ## Quick Setup (stdio)

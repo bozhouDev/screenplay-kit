@@ -1,5 +1,7 @@
 # Screenplay Kit (`screenplay-kit`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bozhoudev-screenplay-kit-f12df134/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bozhoudev-screenplay-kit-f12df134)
+
 **Deterministic screenplay parser, PDF↔FDX/Fountain converter, Hollywood 1/8th-page engine, 4-color stripboard & Cast DOOD scheduler, Open Script Breakdown Standard (OSBS v1.0), CLI, and zero-token MCP server.**
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · [Docs & OSBS v1.0 Spec](https://bozhoudev.github.io/screenplay-kit/en/) · [Public Benchmark](https://bozhoudev.github.io/screenplay-kit/en/benchmark/) · [Local Browser Inspector](https://bozhoudev.github.io/screenplay-kit/en/inspector/)
