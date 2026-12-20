@@ -1,0 +1,10 @@
+{
+  "name": "@screenplay-kit/site",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Bilingual (EN/ZH) static documentation, Open Script Breakdown Standard (OSBS v1.0) spec, reproducible benchmark, MCP guide, and browser-local inspector for screenplay-kit.",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  }
+}

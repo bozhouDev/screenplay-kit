@@ -1,0 +1,153 @@
+{
+  "benchmarkVersion": "1.0.0",
+  "generatedAt": "2026-12-20T08:47:41.345Z",
+  "nodeVersion": "v23.11.0",
+  "corpusLicense": "MIT (100% original & synthetic fixtures — zero third-party copyrighted scripts)",
+  "summary": {
+    "roundtripFixtureCount": 6,
+    "totalReferenceParagraphs": 442,
+    "totalExactMatchedParagraphs": 442,
+    "microExactMatchPct": 100,
+    "microTextMatchPct": 100,
+    "macroExactMatchPct": 100,
+    "perfectRoundtripFixtures": 6,
+    "edgeCaseChecksPassed": 6,
+    "edgeCaseChecksTotal": 6
+  },
+  "roundtrips": [
+    {
+      "id": "night-pursuit-fdx-pdf-fdx",
+      "fixture": "night-pursuit.fdx",
+      "pipeline": "FDX -> Courier PDF -> FDX",
+      "scenesExpected": 6,
+      "scenesRecovered": 6,
+      "elapsedMs": 81.8,
+      "referenceParagraphs": 181,
+      "outputParagraphs": 181,
+      "exactMatched": 181,
+      "textMatched": 181,
+      "exactPct": 100,
+      "textPct": 100,
+      "precisionPct": 100
+    },
+    {
+      "id": "night-pursuit-pdf-to-fdx",
+      "fixture": "night-pursuit.pdf",
+      "pipeline": "PDF -> FDX (vs. original FDX)",
+      "scenesExpected": 6,
+      "scenesRecovered": 6,
+      "elapsedMs": 11.5,
+      "referenceParagraphs": 181,
+      "outputParagraphs": 181,
+      "exactMatched": 181,
+      "textMatched": 181,
+      "exactPct": 100,
+      "textPct": 100,
+      "precisionPct": 100
+    },
+    {
+      "id": "edge-fdx-tagdata-pdf-fdx",
+      "fixture": "edge-fdx-tagdata.fdx",
+      "pipeline": "FDX -> Courier PDF -> FDX",
+      "scenesExpected": 2,
+      "scenesRecovered": 2,
+      "elapsedMs": 4.5,
+      "referenceParagraphs": 6,
+      "outputParagraphs": 6,
+      "exactMatched": 6,
+      "textMatched": 6,
+      "exactPct": 100,
+      "textPct": 100,
+      "precisionPct": 100
+    },
+    {
+      "id": "edge-dual-dialogue-fountain-pdf-fdx",
+      "fixture": "edge-dual-dialogue.fountain",
+      "pipeline": "Fountain -> Courier PDF -> FDX",
+      "scenesExpected": 3,
+      "scenesRecovered": 3,
+      "elapsedMs": 5.3,
+      "referenceParagraphs": 25,
+      "outputParagraphs": 25,
+      "exactMatched": 25,
+      "textMatched": 25,
+      "exactPct": 100,
+      "textPct": 100,
+      "precisionPct": 100
+    },
+    {
+      "id": "edge-production-numbers-fountain-pdf-fdx",
+      "fixture": "edge-production-numbers-omitted.fountain",
+      "pipeline": "Fountain -> Courier PDF -> FDX",
+      "scenesExpected": 4,
+      "scenesRecovered": 4,
+      "elapsedMs": 4,
+      "referenceParagraphs": 15,
+      "outputParagraphs": 15,
+      "exactMatched": 15,
+      "textMatched": 15,
+      "exactPct": 100,
+      "textPct": 100,
+      "precisionPct": 100
+    },
+    {
+      "id": "zh-short-drama-fountain-fdx-roundtrip",
+      "fixture": "zh-short-drama.fountain",
+      "pipeline": "CJK Fountain -> FDX -> Fountain -> FDX",
+      "scenesExpected": 5,
+      "scenesRecovered": 5,
+      "elapsedMs": 6,
+      "referenceParagraphs": 34,
+      "outputParagraphs": 34,
+      "exactMatched": 34,
+      "textMatched": 34,
+      "exactPct": 100,
+      "textPct": 100,
+      "precisionPct": 100
+    }
+  ],
+  "edgeCaseChecks": [
+    {
+      "id": "split-scene-numbers",
+      "description": "Split PDF scene numbers (\"1 0 INT.\" -> \"10\")",
+      "passed": true,
+      "elapsedMs": 0.4,
+      "detail": "Recovered 3/3 split scene numbers (10, 11, 12)"
+    },
+    {
+      "id": "omitted-and-production-numbers",
+      "description": "Production alphanumeric numbers (1A, FB3C, A12) + OMITTED stripping + Flashback Story Days",
+      "passed": true,
+      "elapsedMs": 0.2,
+      "detail": "4 active scenes (1A, 2, FB3C, A12), OMITTED #3 skipped, flashback isolated"
+    },
+    {
+      "id": "cjk-scene-headers-and-quantities",
+      "description": "Bilingual EN/CJK scene headers (内景/外景) + exact ZH/EN quantity parsing",
+      "passed": true,
+      "elapsedMs": 2.2,
+      "detail": "8/8 EN/CJK scene headings classified; exact quantities (2, 3, 36) verified"
+    },
+    {
+      "id": "fdx-tagdata-roundtrip",
+      "description": "FDX <TagData> bounded import & lossless inline TagNumber roundtrip",
+      "passed": true,
+      "elapsedMs": 1.4,
+      "detail": "10/10 elements preserved across <TagData> roundtrip"
+    },
+    {
+      "id": "xxe-dtd-blocked",
+      "description": "XXE / DTD entity expansion payload hard-blocked",
+      "passed": true,
+      "elapsedMs": 0,
+      "detail": "CorruptedFdxError thrown before XML scanning"
+    },
+    {
+      "id": "osbs-schema-and-stripboard-dood",
+      "description": "OSBS v1.0 schema validation (Breakdown + Stripboard + DOOD) & 3-strategy optimizer",
+      "passed": true,
+      "elapsedMs": 2.9,
+      "detail": "All 3 OSBS schemas valid; Night Pursuit: 6 scenes, 6 6/8 pgs, 5 -> 3 company moves"
+    }
+  ]
+}

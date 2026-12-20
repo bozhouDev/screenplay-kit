@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<FinalDraft DocumentType="Script" Template="No" Version="5">
+  <TitlePage>
+    <Content>
+      <Paragraph Alignment="Center" Type="Action">
+        <Text Style="Bold">Tagged Workshop</Text>
+      </Paragraph>
+      <Paragraph Alignment="Center" Type="Action">
+        <Text>Written by</Text>
+      </Paragraph>
+      <Paragraph Alignment="Center" Type="Action">
+        <Text>screenplay-kit Original Fixture (MIT)</Text>
+      </Paragraph>
+    </Content>
+  </TitlePage>
+  <Content>
+    <Paragraph Type="Scene Heading" Number="1">
+      <SceneProperties Length="3/8" Page="1" Title="Workshop setup"/>
+      <Text>INT. CLOCKMAKER WORKSHOP - DAY</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>ARTHUR inspects a </Text>
+      <Text TagNumber="1">brass pocket watch</Text>
+      <Text> beside two </Text>
+      <Text TagNumber="2">magnifying lamps</Text>
+      <Text>. Outside the window, a </Text>
+      <Text TagNumber="3">vintage delivery van</Text>
+      <Text> idles in the rain.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>ARTHUR</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Keep the mainspring dry until the courier arrives.</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" Number="2A">
+      <SceneProperties Length="2/8" Page="1" Title="Street handoff"/>
+      <Text>EXT. COBBLESTONE STREET - NIGHT</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Heavy </Text>
+      <Text TagNumber="4">practical rain</Text>
+      <Text> drenches Arthur&apos;s </Text>
+      <Text TagNumber="5">wool overcoat</Text>
+      <Text> as he hands the parcel through the van window.</Text>
+    </Paragraph>
+  </Content>
+  <TagData>
+    <TagCategories>
+      <TagCategory Color="#7448D6" Id="cat-pr" Name="Props" Number="1" Style="Bold"/>
+      <TagCategory Color="#A33FC4" Id="cat-vh" Name="Vehicles" Number="2" Style="Bold"/>
+      <TagCategory Color="#108F7A" Id="cat-sx" Name="Special Effects" Number="3" Style="Bold"/>
+      <TagCategory Color="#2468C2" Id="cat-wd" Name="Costumes" Number="4" Style="Bold"/>
+      <TagCategory Color="#8E742C" Id="cat-eq" Name="Special Equipment" Number="5" Style="Bold"/>
+      <TagCategory Color="#777777" Id="cat-custom" Name="Custom Horology" Number="6" Style="Bold"/>
+    </TagCategories>
+    <TagDefinitions>
+      <TagDefinition CatId="cat-pr" Id="def-watch" Label="Brass pocket watch" Number="1"/>
+      <TagDefinition CatId="cat-custom" Id="def-horology" Label="Antique escapement" Number="2"/>
+      <TagDefinition CatId="cat-eq" Id="def-lamps" Label="Magnifying lamps" Number="3"/>
+      <TagDefinition CatId="cat-vh" Id="def-van" Label="Vintage delivery van" Number="4"/>
+      <TagDefinition CatId="cat-sx" Id="def-rain" Label="Practical rain" Number="5"/>
+      <TagDefinition CatId="cat-wd" Id="def-coat" Label="Wool overcoat" Number="6"/>
+      <TagDefinition CatId="cat-pr" Id="def-parcel" Label="Wax-sealed parcel" Number="7"/>
+    </TagDefinitions>
+    <Tags>
+      <Tag Number="1"><DefId>def-watch</DefId><DefId>def-horology</DefId></Tag>
+      <Tag Number="2" Quantity="2"><DefId>def-lamps</DefId></Tag>
+      <Tag Number="3"><DefId>def-van</DefId></Tag>
+      <Tag Number="4"><DefId>def-rain</DefId></Tag>
+      <Tag Number="5" LinkedCast="ARTHUR"><DefId>def-coat</DefId></Tag>
+      <Tag Number="6"><DefId>def-parcel</DefId><SceneNumber>2A</SceneNumber></Tag>
+    </Tags>
+  </TagData>
+</FinalDraft>

@@ -1,0 +1,56 @@
+# screenplay-kit
+
+> Open-source (MIT), zero-AI-cost TypeScript toolkit for deterministic film pre-production: multi-format screenplay parsing (`.fdx`, `.fountain`, text `.pdf`, `.txt` in English & Chinese), PDF↔FDX/Fountain conversion, Hollywood 1/8th-page math, 4-color stripboard scheduling, Cast Day-Out-of-Days (DOOD), Open Script Breakdown Standard (OSBS v1.0) JSON Schemas, CLI, and stdio MCP server.
+
+## Canonical URLs
+
+- Documentation Home (EN): https://bozhoudev.github.io/screenplay-kit/en/
+- Documentation Home (ZH): https://bozhoudev.github.io/screenplay-kit/zh/
+- Open Script Breakdown Standard (OSBS v1.0 Spec, EN): https://bozhoudev.github.io/screenplay-kit/en/spec/
+- Open Script Breakdown Standard (OSBS v1.0 Spec, ZH): https://bozhoudev.github.io/screenplay-kit/zh/spec/
+- Raw Spec Markdown (EN / ZH): https://bozhoudev.github.io/screenplay-kit/en/spec.md | https://bozhoudev.github.io/screenplay-kit/zh/spec.md
+- Public Reproducible Benchmark (EN / ZH): https://bozhoudev.github.io/screenplay-kit/en/benchmark/ | https://bozhoudev.github.io/screenplay-kit/zh/benchmark/
+- Raw Benchmark Markdown (EN / ZH): https://bozhoudev.github.io/screenplay-kit/en/benchmark.md | https://bozhoudev.github.io/screenplay-kit/zh/benchmark.md
+- CLI & Zero-Token MCP Server Guide (EN / ZH): https://bozhoudev.github.io/screenplay-kit/en/mcp/ | https://bozhoudev.github.io/screenplay-kit/zh/mcp/
+- Local Browser Inspector (Zero Uploads, EN / ZH): https://bozhoudev.github.io/screenplay-kit/en/inspector/ | https://bozhoudev.github.io/screenplay-kit/zh/inspector/
+- JSON Schemas (Draft 2020-12):
+  - https://bozhoudev.github.io/screenplay-kit/schemas/breakdown-document.schema.json
+  - https://bozhoudev.github.io/screenplay-kit/schemas/stripboard.schema.json
+  - https://bozhoudev.github.io/screenplay-kit/schemas/dood.schema.json
+- Full Machine Context: https://bozhoudev.github.io/screenplay-kit/llms-full.txt
+- GitHub Repository: https://github.com/bozhouDev/screenplay-kit
+
+## Packages & Tools
+
+- `@screenplay-kit/schema`: OSBS v1.0 JSON Schemas, 15-department taxonomy (`CA..EQ`), 4-color stripboard + Movie Magic Scheduling colors, Cast DOOD codes (`SW/W/H/WF/SWF/OFF`), XXE-bounded FDX `<TagData>` limits & 50+ aliases.
+- `@screenplay-kit/core`: Deterministic parser (`.fdx`, `.fountain`, text `.pdf`, `.txt`, EN & CJK), two-pass PDF geometry profiling, safe FDX XML & `<TagData>` reader/writer, 1/8th-page engine, 3-strategy stripboard optimizer (`fewest_moves`, `cast_friendly`, `daylight_first`), Cast DOOD, Story Days, Shoot Report, and Fountain↔FDX↔Courier 12pt PDF converters.
+- `@screenplay-kit/cli`: `screenplay-kit` CLI (`parse`, `convert`, `eighths`, `schedule`, `dood`, `validate`, `info`).
+- `@screenplay-kit/mcp`: `npx -y @screenplay-kit/mcp` zero-token stdio MCP server exposing `parse_screenplay`, `convert_screenplay`, `calculate_eighths`, `generate_shoot_report`, `optimize_stripboard`, `calculate_cast_dood`, `validate_breakdown_schema`.
+
+## Maintainer (EN)
+
+<!-- BRAND:START:llms-maintainer-en -->
+screenplay-kit and the Open Script Breakdown Standard (OSBS v1.0) are open-source (MIT) and maintained by ScriptBreakdown.app (https://scriptbreakdown.app). The deterministic parsing, 1/8th-page math, stripboard scheduling, DOOD, and FDX <TagData> schema are fully open; full 15-department AI extraction, E&O clearance, and multi-sheet crew delivery packs are offered on ScriptBreakdown.app.
+
+- Maintainer Home: https://scriptbreakdown.app
+- Methodology (1/8th-page & breakdown spec): https://scriptbreakdown.app/methodology
+- PDF to FDX Converter: https://scriptbreakdown.app/pdf-to-fdx
+- FDX to PDF Converter: https://scriptbreakdown.app/fdx-to-pdf
+- Shooting Schedule & Stripboard Generator: https://scriptbreakdown.app/shooting-schedule-generator
+- 15-Department Script Breakdown Sheet: https://scriptbreakdown.app/script-breakdown-sheet
+- Live Sample Breakdown (Night Pursuit): https://scriptbreakdown.app/sample-breakdown
+<!-- BRAND:END:llms-maintainer-en -->
+
+## 维护方说明（中文）
+
+<!-- BRAND:START:llms-maintainer-zh -->
+screenplay-kit 与开放剧本拆解规范（OSBS v1.0）由 ScriptBreakdown.app (https://scriptbreakdown.app) 以 MIT 协议开源维护。确定性解析、1/8 页公式、4 色顺场表、DOOD 与 FDX <TagData> 规范完全开放；全剧 15 部门 AI 深度拆解、E&O 清权与多表剧组交付包由 ScriptBreakdown.app 提供。
+
+- 维护方官网：https://scriptbreakdown.app
+- 1/8 页数与拆场方法论：https://scriptbreakdown.app/methodology
+- PDF 转 FDX 工具：https://scriptbreakdown.app/pdf-to-fdx
+- FDX 转 PDF 工具：https://scriptbreakdown.app/fdx-to-pdf
+- 顺场表与排期生成器：https://scriptbreakdown.app/shooting-schedule-generator
+- 15 部门拆场表：https://scriptbreakdown.app/script-breakdown-sheet
+- 拆场样张（Night Pursuit）：https://scriptbreakdown.app/sample-breakdown
+<!-- BRAND:END:llms-maintainer-zh -->

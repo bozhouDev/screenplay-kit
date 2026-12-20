@@ -1,0 +1,53 @@
+{
+  "name": "@screenplay-kit/cli",
+  "version": "0.1.0",
+  "description": "Deterministic screenplay CLI for parsing (.fdx/.fountain/.pdf/.txt), format conversion, Hollywood 1/8th-page breakdown, 4-color stripboard scheduling, Cast DOOD, and OSBS v1.0 schema validation.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "screenplay-kit": "./dist/bin.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "keywords": [
+    "screenplay",
+    "cli",
+    "fdx",
+    "fountain",
+    "pdf-to-fdx",
+    "script-breakdown",
+    "stripboard",
+    "dood",
+    "filmmaking"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bozhouDev/screenplay-kit.git",
+    "directory": "packages/cli"
+  },
+  "homepage": "https://bozhoudev.github.io/screenplay-kit/en/",
+  "dependencies": {
+    "@screenplay-kit/core": "workspace:*",
+    "@screenplay-kit/schema": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.4"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node -e \"import('node:fs').then(fs => fs.chmodSync('dist/bin.js', 0o755))\"",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  }
+}

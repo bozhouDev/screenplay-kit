@@ -1,0 +1,232 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bozhoudev.github.io/screenplay-kit/schemas/breakdown-document.schema.json",
+  "title": "Open Script Breakdown Standard (OSBS v1.0) — Breakdown Document",
+  "description": "Standard JSON representation for a parsed screenplay, scene-level 1/8th-page breakdown, 15-department tagged elements, FDX <TagData> inline spans, and optional stripboard/DOOD metadata.",
+  "type": "object",
+  "required": ["title", "format", "totalEighths", "scenes"],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "1.0.0",
+      "description": "Open Script Breakdown Standard version."
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "author": {
+      "type": "string"
+    },
+    "fileName": {
+      "type": "string"
+    },
+    "format": {
+      "type": "string",
+      "enum": ["fdx", "fountain", "pdf", "txt"]
+    },
+    "shootType": {
+      "type": "string",
+      "enum": ["short", "commercial", "mv", "vertical", "feature"]
+    },
+    "totalEighths": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Total script length in Hollywood 1/8th-page units."
+    },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ScriptScene"
+      }
+    },
+    "stripboardDays": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/StripboardDay"
+      }
+    },
+    "scheduleStrategy": {
+      "type": "string",
+      "enum": ["fewest_moves", "cast_friendly", "daylight_first"]
+    },
+    "banners": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/StripboardBanner"
+      }
+    },
+    "castOrder": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "characterAgeHints": {
+      "type": "object",
+      "additionalProperties": { "type": "number", "minimum": 0 }
+    },
+    "omittedSceneNumbers": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "parseWarnings": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "pdfCleanupStats": {
+      "type": "object",
+      "required": ["removedHeaders", "removedPageNumbers", "removedRevisionMarks"],
+      "properties": {
+        "removedHeaders": { "type": "integer", "minimum": 0 },
+        "removedPageNumbers": { "type": "integer", "minimum": 0 },
+        "removedRevisionMarks": { "type": "integer", "minimum": 0 },
+        "pageCount": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "parseDurationMs": {
+      "type": "number",
+      "minimum": 0
+    }
+  },
+  "$defs": {
+    "DepartmentCode": {
+      "type": "string",
+      "enum": [
+        "CA",
+        "BG",
+        "ST",
+        "PR",
+        "SD",
+        "VH",
+        "WP",
+        "WD",
+        "HM",
+        "SX",
+        "VX",
+        "SM",
+        "LO",
+        "AN",
+        "EQ"
+      ]
+    },
+    "StripType": {
+      "type": "string",
+      "enum": ["int-day", "ext-day", "int-night", "ext-night"]
+    },
+    "ScriptBlock": {
+      "type": "object",
+      "required": ["type", "text"],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": ["action", "character", "parenthetical", "dialogue", "transition"]
+        },
+        "text": { "type": "string" }
+      }
+    },
+    "FdxTagOccurrence": {
+      "type": "object",
+      "required": ["blockIndex", "start", "end", "tagNumber", "defId", "textChecksum"],
+      "properties": {
+        "blockIndex": { "type": "integer", "minimum": 0 },
+        "start": { "type": "integer", "minimum": 0 },
+        "end": { "type": "integer", "minimum": 0 },
+        "tagNumber": { "type": "string", "minLength": 1 },
+        "defId": { "type": "string", "minLength": 1 },
+        "textChecksum": { "type": "string", "minLength": 1 }
+      }
+    },
+    "BreakdownElement": {
+      "type": "object",
+      "required": ["id", "code", "name", "source"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "code": { "$ref": "#/$defs/DepartmentCode" },
+        "name": { "type": "string", "minLength": 1 },
+        "verbatimText": { "type": "string" },
+        "reason": { "type": "string" },
+        "source": {
+          "type": "string",
+          "enum": ["rule", "manual", "fdx_import", "external"]
+        },
+        "quantity": { "type": "integer", "minimum": 1 },
+        "linkedCast": { "type": "string" },
+        "notes": { "type": "string" },
+        "fdxTagOccurrences": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/FdxTagOccurrence" }
+        }
+      }
+    },
+    "ScriptScene": {
+      "type": "object",
+      "required": [
+        "sceneNumber",
+        "slugline",
+        "intExt",
+        "location",
+        "timeOfDay",
+        "stripType",
+        "startPage",
+        "eighths",
+        "speakingCast",
+        "blocks",
+        "elements"
+      ],
+      "properties": {
+        "sceneNumber": { "type": "integer", "minimum": 1 },
+        "sceneNumberLabel": { "type": "string" },
+        "slugline": { "type": "string", "minLength": 1 },
+        "intExt": { "type": "string", "enum": ["INT", "EXT", "INT/EXT"] },
+        "location": { "type": "string" },
+        "primaryLocation": { "type": "string" },
+        "timeOfDay": { "type": "string", "enum": ["DAY", "NIGHT", "DAWN", "DUSK"] },
+        "stripType": { "$ref": "#/$defs/StripType" },
+        "scriptDay": { "type": "string" },
+        "startPage": { "type": "integer", "minimum": 1 },
+        "eighths": { "type": "integer", "minimum": 1 },
+        "synopsis": { "type": "string" },
+        "speakingCast": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "blocks": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/ScriptBlock" }
+        },
+        "rawText": { "type": "string" },
+        "complexityScore": { "type": "number", "minimum": 0, "maximum": 100 },
+        "complexityTags": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "elements": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/BreakdownElement" }
+        }
+      }
+    },
+    "StripboardDay": {
+      "type": "object",
+      "required": ["dayNumber", "label", "sceneNumbers"],
+      "properties": {
+        "dayNumber": { "type": "integer", "minimum": 1 },
+        "label": { "type": "string" },
+        "sceneNumbers": {
+          "type": "array",
+          "items": { "type": "integer", "minimum": 1 }
+        }
+      }
+    },
+    "StripboardBanner": {
+      "type": "object",
+      "required": ["id", "dayNumber", "afterIndex", "label", "kind"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "dayNumber": { "type": "integer", "minimum": 1 },
+        "afterIndex": { "type": "integer", "minimum": 0 },
+        "label": { "type": "string" },
+        "kind": { "type": "string", "enum": ["move", "meal", "dayoff", "note"] }
+      }
+    }
+  }
+}

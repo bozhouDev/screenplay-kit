@@ -1,0 +1,561 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<FinalDraft DocumentType="Script" Template="No" Version="5">
+  <TitlePage>
+    <Content>
+      <Paragraph Alignment="Center" Type="Action">
+        <Text Style="Bold">Night Pursuit</Text>
+      </Paragraph>
+      <Paragraph Alignment="Center" Type="Action">
+        <Text>Written by</Text>
+      </Paragraph>
+      <Paragraph Alignment="Center" Type="Action">
+        <Text>ScriptBreakdown</Text>
+      </Paragraph>
+    </Content>
+  </TitlePage>
+  <Content>
+    <Paragraph Type="Scene Heading" Number="1">
+      <Text>EXT. RAINY ALLEYWAY - NIGHT</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Torrential rain. A loose gate taps a chain-link fence. Two quick knocks and one slow one.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Detective MARCUS (40s, soaked trench coat, fresh scar above left eyebrow) sprints past overflowing dumpsters, clutching a battered brass revolver.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>A rusted 1988 Ford Crown Victoria screeches around the corner. The gust takes Marcus&apos;s hat. It sails over the fence as the driver&apos;s door swings wide. Nobody inside.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Marcus holsters the revolver. He reaches for his police radio.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>MARCUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Dispatch, cancel the pursuit. I think I just lost a race to a parked car.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>The radio gives him a long, expensive silence.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Behind the fence, a frightened LILY (8) holds a glowing red flare. The red light rocks from side to side. Her other hand is curled around the wire.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Marcus takes a knee. Slips the radio back on his belt.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>MARCUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You see who was driving?</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>She shakes her head.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>MARCUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>That&apos;s okay. I&apos;m good at losing things. My ex-wife took the golden retriever and my sailboat.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>A tiny smile.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>MARCUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Kept the hat, though.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>He touches his bare head. Lily almost laughs.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>She taps the fence. Two quick knocks and one slow one. The gate isn&apos;t moving.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>A thin answer comes back from the car.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Marcus looks around. When he looks back, the flare is on the ground. The girl&apos;s gone.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>On the other side of the fence a single red line runs down the wall. It points straight at the car.</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" Number="2">
+      <Text>INT. CROWN VICTORIA - NIGHT</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Rain walks across the cracked windshield. The car sits still. The only light comes from a flickering dash clock.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>2:14.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>MARCUS leans in through the open door. The passenger seat is wet. The driver&apos;s seat is dry.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>He taps the wheel twice, then once. Waits.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>A faint rattle. The clock goes dark.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Marcus sits. Shuts the door. The rattle comes again, louder. Coins jumping in the ashtray.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>MARCUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay. What are you sitting on?</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>He slides the ashtray out. A cheap black phone is wedged in the gap behind it, vibrating against the metal.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>A call in progress. No name. Just a timer rolling over to forty minutes.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>MARCUS</Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical">
+      <Text>(into the phone)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>This is Detective Vale. Can you hear me?</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>He holds the phone to his ear. A short burst of static.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>MARCUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Once for no. Twice for yes.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Two taps.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>MARCUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>The little girl. Is she yours?</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Two taps. Then a high, thin whistle, rising to a howl.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Through the wet glass, three lights on the harbor overpass go out in sequence. The howl dies with the last one.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>The whistle stops. He gets a mouthful of his own voice, thin and far away.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>MARCUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Can you hear me?</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>The echo takes a full second to return.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Marcus raps his knuckles on the windshield. He hears it come back through the phone.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>MARCUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You&apos;re right here.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>The call drops.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Marcus holds the phone against the glass. In the reflection the lights come back on. One. Two. Three.</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" Number="3">
+      <Text>EXT. HARBOR OVERPASS - DAY</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Morning. A line of twelve uniformed officers sweeps the pavement between two marked police cruisers.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>MARCUS waits at the rail with the black phone in a clear evidence bag. A strip of tape holds the seam of his coat together.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>ELENA (30s), a harbor electrician in a yellow work jacket, sets a dented lunch tin on the rail. She pulls a pair of ear defenders down around her neck.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>ELENA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Who told you to search up here?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>MARCUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Heard your lights go out. Then I heard them come back.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>ELENA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You can hear a lamp from that alley?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>MARCUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I&apos;d swear to it.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Elena takes a coin from her pocket. Strikes the rail.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>A high whistle travels along the steel. Far below them a loose metal panel sings back.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>ELENA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Old fog signal. They cut the air line when they built the bridge. Left the pipes in.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>MARCUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Where do they come out?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>ELENA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Half the waterfront. Why?</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Marcus holds up the bag. The phone lights up again.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Elena sees the wallpaper. A picture of Lily in a paper crown, missing both front teeth.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>She drops the coin.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>ELENA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>That&apos;s my brother&apos;s phone.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>MARCUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Tom?</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Elena nods.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>ELENA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>The little girl. Was she wearing a red coat?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>MARCUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I couldn&apos;t tell. Everything was red.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>The officers keep walking. The coin winds down in smaller and smaller circles.</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" Number="4">
+      <Text>INT. PRECINCT - DAY</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>A harbor map covers the briefing table. ELENA pins it flat with the lunch tin. MARCUS puts the bagged phone beside it.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Elena traces the old air line in blue pencil. It branches into a dozen narrow fingers.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>ELENA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>My brother checks the pumps at night. He takes Lily along when I work late.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>MARCUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I had three cars looking for him. Someone saw that sedan roll down the hill.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>ELENA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>He parks it up by the laundry. Always leaves it in gear.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Marcus turns the map so the hill runs toward him.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>MARCUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>What if she needed somebody to chase it?</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Elena takes her hand off the paper. The corner rolls back up. On the underside, a faded stamp.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>HARBOR WORKS. PRESSURE TEST. RETURN TO BAY 6.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>ELENA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Do that knock again.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Marcus taps the tabletop. Two quick knocks and one slow one.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Elena answers with the same rhythm on the lid of the tin.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>ELENA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>That&apos;s how we used to call each other in for supper.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>The black phone vibrates inside the bag. Marcus puts it on speaker. A weak whistle. Two knocks. Then nothing.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Marcus slides his finger back along the blue line. Bay 6 ends right under the alley.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>MARCUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You can get in from the street?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>ELENA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Not since they sealed the stairs.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Elena circles Bay 6. The blue pencil snaps.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>ELENA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>It&apos;s a tide gate. At nine tonight that room fills up.</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" Number="5">
+      <Text>INT. PUMP HOUSE - NIGHT</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>A beam from ELENA&apos;s flashlight cuts through a room full of old pipework. A brass number six hangs upside down from a single screw.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>MARCUS pulls the outer door closed against the wind. Silence.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>MARCUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Eight fifty-two.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Elena strikes the pipe with the lunch tin. Two quick knocks and one slow one.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Nothing.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>She moves to the next pipe. Tries again.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>A weak answer, right by Marcus&apos;s feet.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>He lifts a rubber mat. A square inspection hatch. The handle is missing. A thin red line runs across the paint.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>MARCUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Same red as the alley.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>ELENA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>My brother marks anything that sticks.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Marcus puts an ear to the floor. A rush of water, like a train going past.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>MARCUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Tom! Get back from the door!</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Two knocks.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Elena shines the beam through a small hole in the plate. It comes back broken into a hundred little moving pieces.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>ELENA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>That&apos;s water. Right up to the hatch.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>A warning bell sounds. Marcus grabs the lip of the hatch. It doesn&apos;t give.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Elena drops to her knees. She threads the wire handle of the tin through two holes in the plate.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>ELENA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>On three.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>MARCUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>One.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>They pull. The handle comes off the tin. The hatch opens an inch.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>ELENA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You always do that?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>MARCUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Only when I&apos;m scared.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Elena slides the lid into the gap. Marcus shifts his weight and the lid buckles. The plate stays up.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>ELENA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Again.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>This time he waits for her nod.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>The gap widens. Water slaps the underside of the plate.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>A hand curls around the gap from below. Elena grabs it.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>They lift together. TOM (30s), shivering in blue coveralls, rolls onto the mat. His right boot is missing.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>TOM</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Where&apos;s Lily?</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>The bell cuts off. In the quiet, from somewhere out in the dark, two quick knocks and one slow one.</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" Number="6">
+      <Text>EXT. RAINY ALLEYWAY - NIGHT</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>The rain has stopped. In the gutter the last of the red light blinks on and off.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>LILY sits on the bottom rail of the fence. She taps a loose length of pipe with the heel of a man&apos;s work boot.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>MARCUS steps into the alley. ELENA follows, supporting TOM. A silver blanket hangs from his shoulders.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Lily drops the boot. Tom opens his arms. She runs straight past him.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>He turns.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>She&apos;s gone to fetch the boot. She brings it to him, tips a whole cup of water out of it and sets it carefully in front of his bare foot.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>TOM</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Thank you.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>She climbs under the blanket. For a moment there are four feet and no faces.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Elena hands Marcus the lunch tin. It has a new dent in the shape of a thumb.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>ELENA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You can tell the desk she found him.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>MARCUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>She found us.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Lily peeks out. She points at the top of his head.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Marcus pats his hair. Still nothing.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>She reaches into the boot and pulls out a sopping wet detective&apos;s hat.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>MARCUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I&apos;ve been looking for that.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>She sets it on her own head. It falls over her eyes.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Marcus knocks on the brim. Twice fast. Once slow.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>From under the hat comes the answer. Two quick knocks and one slow one.</Text>
+    </Paragraph>
+  </Content>
+</FinalDraft>

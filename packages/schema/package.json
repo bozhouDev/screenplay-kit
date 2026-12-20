@@ -1,0 +1,49 @@
+{
+  "name": "@screenplay-kit/schema",
+  "version": "0.1.0",
+  "description": "Open Script Breakdown Standard (OSBS v1.0): JSON Schemas, TypeScript types, 15-department taxonomy, 4-color stripboard & MMS colors, FDX <TagData> mappings, and runtime validators.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./schemas/breakdown-document.schema.json": "./schemas/breakdown-document.schema.json",
+    "./schemas/stripboard.schema.json": "./schemas/stripboard.schema.json",
+    "./schemas/dood.schema.json": "./schemas/dood.schema.json"
+  },
+  "files": [
+    "dist",
+    "schemas",
+    "README.md"
+  ],
+  "keywords": [
+    "screenplay",
+    "script-breakdown",
+    "osbs",
+    "json-schema",
+    "stripboard",
+    "dood",
+    "fdx",
+    "final-draft",
+    "filmmaking"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bozhouDev/screenplay-kit.git",
+    "directory": "packages/schema"
+  },
+  "homepage": "https://bozhoudev.github.io/screenplay-kit/en/spec/",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.4"
+  }
+}

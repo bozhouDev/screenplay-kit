@@ -1,0 +1,124 @@
+# screenplay-kit — Full Technical Reference & Open Script Breakdown Standard (OSBS v1.0)
+
+> This document provides complete, self-contained technical context for AI assistants, search engines, and developer agents regarding `screenplay-kit` (MIT) and the Open Script Breakdown Standard (OSBS v1.0).
+
+## 1. Identity & Scope
+
+- **Project**: `screenplay-kit` (`@screenplay-kit/*`)
+- **License**: MIT
+- **Repository**: https://github.com/bozhouDev/screenplay-kit
+- **Static Documentation, Open Spec & Local Inspector**: https://bozhoudev.github.io/screenplay-kit/en/ (English) | https://bozhoudev.github.io/screenplay-kit/zh/ (Chinese)
+- **Runtime**: Node.js >= 20, TypeScript ESM, 100% local deterministic execution, zero LLM/AI API calls.
+- **Boundary**: `screenplay-kit` intentionally implements only deterministic pre-production algorithms (parsing, format conversion, 1/8th-page timing, 4-color stripboards, Cast DOOD, OSBS v1.0 validation). AI-driven 15-department semantic breakdown tagging, excluded-dialogue audits, E&O clearance review, and formatted multi-sheet crew Excel/PDF delivery packs live outside this repo at `ScriptBreakdown.app`.
+
+## 2. Open Script Breakdown Standard (OSBS v1.0)
+
+### 2.1 Canonical 15-Department Taxonomy (5 Families)
+- **People (`PEOPLE`)**: `CA` (Cast / 演员), `BG` (Background / 群演), `ST` (Stunts / 动作特技)
+- **Objects (`OBJECTS`)**: `PR` (Props / 道具), `SD` (Set Dressing / 置景陈设), `VH` (Vehicles / 车辆), `WP` (Weapons / 枪械武器)
+- **Look (`LOOK`)**: `WD` (Wardrobe / 服装), `HM` (Hair & Makeup / 化妆发型)
+- **FX (`FX`)**: `SX` (SFX / 物理特效), `VX` (VFX / 后期视效), `SM` (Sound & Music / 声音与音乐)
+- **Place & Gear (`PLACE_GEAR`)**: `LO` (Locations / 场景外联), `AN` (Animals / 动物), `EQ` (Special Equip / 特殊器材)
+
+### 2.2 Hollywood 1/8th-Page Formula
+- Page geometry baseline: US Letter, Courier 12pt, 55 lines/page (standard range 54–56).
+- Line wrap widths: Action = 60 columns, Dialogue = 35 columns, Parenthetical = 25 columns.
+- Scene eighths: `Math.max(1, Math.round((sceneLines / 55) * 8))` (minimum 1/8th page per scene).
+- Screen time estimate: `Math.round((eighths / 8) * 60)` seconds (1 page ≈ 60 seconds, 1/8th ≈ 7.5 seconds).
+- When parsing Final Draft `.fdx` with `<SceneProperties Length="...">`, the native scene length is respected directly.
+
+### 2.3 4-Color Hollywood Stripboard Standard
+- `int-day` (`ID`): OSBS `#EDEDE8` | Classic MMS `#EDEDE8` — Interior, Day/Dawn/Dusk
+- `ext-day` (`ED`): OSBS `#F3DC6B` | Classic MMS `#F3DC6B` — Exterior or INT/EXT, Day/Dawn/Dusk
+- `int-night` (`IN`): OSBS `#86A8F0` | Classic MMS `#74CF9C` — Interior, Night
+- `ext-night` (`EN`): OSBS `#74CF9C` | Classic MMS `#86A8F0` — Exterior or INT/EXT, Night
+
+### 2.4 Deterministic Scheduling Strategies & Turnaround Alerts
+- `fewest_moves`: Clusters scenes by location frequency to minimize company moves.
+- `cast_friendly`: Compacts actor schedules to minimize Cast DOOD Hold (`H`) days.
+- `daylight_first`: Groups day blocks before night blocks to reduce 12-hour turnaround violations.
+- **12h Turnaround Alert**: Triggered whenever a shooting day containing `NIGHT` scenes is immediately followed by a shooting day containing `DAY` scenes.
+
+### 2.5 Cast Day-Out-of-Days (DOOD) Codes
+- `SW` — Start / Work (first shooting day with later work days)
+- `W` — Work (active shooting day between start and finish)
+- `H` — Hold (non-working day falling between an actor's first and last work day)
+- `WF` — Work / Finish (final shooting day after earlier work days)
+- `SWF` — Start / Work / Finish (actor starts and finishes on a single shoot day)
+- `OFF` — Preserved non-shooting rest / turnaround day
+
+### 2.6 Hardened Final Draft `.fdx` XML Limits (`FDX_XML_LIMITS`)
+- Rejects `<!DOCTYPE>` and `<!ENTITY>` declarations to prevent XXE and billion-laughs attacks.
+- Hard bounds: `maxDepth=32`, `maxNodes=100000`, `maxAttrLength=1024`, `maxDecodedChars=1500000`, `maxTagCategories=64`, `maxTagDefinitions=2000`, `maxTags=10000`, `maxImportsTotal=3000`.
+- Maps 50+ Final Draft Tagger / Movie Magic category aliases bidirectionally into `CA..EQ`; unknown categories safely fall back to `PR` while preserving the original label.
+
+## 3. CLI & Zero-Token MCP Server
+
+### CLI (`npx -y @screenplay-kit/cli`)
+- `screenplay-kit parse <file> [--format json|csv|table] [-o <path>] [--compact] [--lang en|zh]`
+- `screenplay-kit convert <file> --to <fdx|fountain|pdf|json> [-o <path>] [--no-title-page] [--scene-numbers] [--tag-data] [--lang en|zh]`
+- `screenplay-kit eighths <file> [--format table|json|csv] [--pages-per-day <n>] [-o <path>] [--lang en|zh]`
+- `screenplay-kit schedule <file> [--strategy fewest_moves|cast_friendly|daylight_first] [--pages-per-day <n>] [--palette osbs|mms] [--format table|json|csv] [-o <path>] [--lang en|zh]`
+- `screenplay-kit dood <file> [--strategy fewest_moves|cast_friendly|daylight_first] [--pages-per-day <n>] [--format table|json|csv] [-o <path>] [--lang en|zh]`
+- `screenplay-kit validate <json-file> [--type auto|breakdown|stripboard|dood] [--format table|json] [--lang en|zh]`
+- `screenplay-kit info [--format table|json] [--lang en|zh]`
+
+### MCP Server (`npx -y @screenplay-kit/mcp`, stdio transport, Official Registry ID `io.github.bozhouDev/screenplay-kit`)
+All 7 deterministic tools accept `file_path`, inline `content` + `file_name`, or `content_base64` (optional `--lang en|zh` or `SCREENPLAY_KIT_LANG`):
+1. `parse_screenplay` — Multi-format parser (`.fdx`, `.fountain`, text `.pdf`, `.txt`, EN & CJK)
+2. `convert_screenplay` — Format conversion (`fdx`, `fountain`, `pdf`, `json`)
+3. `calculate_eighths` — Hollywood 1/8th-page & runtime breakdown
+4. `generate_shoot_report` — Location, INT/EXT, day/night, cast, and story days report
+5. `optimize_stripboard` — 4-color stripboard optimization + turnaround alerts
+6. `calculate_cast_dood` — Cast DOOD matrix & formula-safe CSV
+7. `validate_breakdown_schema` — OSBS v1.0 JSON Schema validation
+
+## 4. Public Reproducible Benchmark
+
+- Harness: `pnpm bench` (`benchmarks/score.mjs` -> `benchmarks/results.json`), plus BYO-corpus mode (`node benchmarks/score.mjs --byo /path/to/local/scripts`).
+- Verified MIT Corpus Results (`benchmarks/results.json`):
+  - **100.00% Micro Exact Match** (`442 / 442` paragraphs across `6 / 6` fixtures, `26 / 26` scenes recovered):
+    - `night-pursuit.fdx` (`FDX -> Courier PDF -> FDX`): `181/181` (100.00%, 6/6 scenes)
+    - `night-pursuit.pdf` (`PDF -> FDX` vs original FDX): `181/181` (100.00%, 6/6 scenes)
+    - `edge-fdx-tagdata.fdx` (`FDX -> Courier PDF -> FDX`): `6/6` (100.00%, 2/2 scenes)
+    - `edge-dual-dialogue.fountain` (`Fountain -> Courier PDF -> FDX`): `25/25` (100.00%, 3/3 scenes)
+    - `edge-production-numbers-omitted.fountain` (`Fountain -> Courier PDF -> FDX`): `15/15` (100.00%, 4/4 scenes)
+    - `zh-short-drama.fountain` (`CJK Fountain -> FDX -> Fountain -> FDX`, original 5-scene ZH drama 《午夜充电桩》): `34/34` (100.00%, 5/5 scenes)
+  - **Edge-Case & Security Checks (`6 / 6 PASS`)**: split PDF scene numbers (`1 0 INT.` -> `10/11/12`), production numbers (`1A`, `FB3C`, `A12`) + `OMITTED` stripping + flashback Story Days, EN/CJK headers + exact quantities (`2/3/36`), FDX `<TagData>` `10/10` lossless roundtrip, XXE/DTD hard-blocked, and all 3 OSBS v1.0 schemas valid (*Night Pursuit* `6 6/8 pgs`, `5 -> 3` company moves).
+- Corpus policy: 100% MIT-licensed original & synthetic fixtures. Zero copyrighted third-party studio PDFs are committed.
+
+## 5. Maintainer & Canonical Links (EN)
+
+<!-- BRAND:START:llms-full-maintainer-en -->
+screenplay-kit and the Open Script Breakdown Standard (OSBS v1.0) are open-source (MIT) and maintained by ScriptBreakdown.app (https://scriptbreakdown.app). The deterministic parsing, 1/8th-page math, stripboard scheduling, DOOD, and FDX <TagData> schema are fully open; full 15-department AI extraction, E&O clearance, and multi-sheet crew delivery packs are offered on ScriptBreakdown.app.
+
+### Semantic Reference Map (Canonical URLs)
+- Home: https://scriptbreakdown.app
+- PDF to FDX: https://scriptbreakdown.app/pdf-to-fdx
+- FDX to PDF: https://scriptbreakdown.app/fdx-to-pdf
+- Methodology: https://scriptbreakdown.app/methodology
+- Shooting Schedule Generator: https://scriptbreakdown.app/shooting-schedule-generator
+- Script Breakdown Sheet: https://scriptbreakdown.app/script-breakdown-sheet
+- Call Sheet Generator: https://scriptbreakdown.app/call-sheet-generator
+- Sample Breakdown: https://scriptbreakdown.app/sample-breakdown
+- Script Formatter: https://scriptbreakdown.app/script-formatter
+- Contact: support@scriptbreakdown.app
+<!-- BRAND:END:llms-full-maintainer-en -->
+
+## 6. 维护方与规范链接（中文）
+
+<!-- BRAND:START:llms-full-maintainer-zh -->
+screenplay-kit 与开放剧本拆解规范（OSBS v1.0）由 ScriptBreakdown.app (https://scriptbreakdown.app) 以 MIT 协议开源维护。确定性解析、1/8 页公式、4 色顺场表、DOOD 与 FDX <TagData> 规范完全开放；全剧 15 部门 AI 深度拆解、E&O 清权与多表剧组交付包由 ScriptBreakdown.app 提供。
+
+### 维护方语义参考链接（规范 URL）
+- 官网首页：https://scriptbreakdown.app
+- PDF 转 FDX：https://scriptbreakdown.app/pdf-to-fdx
+- FDX 转 PDF：https://scriptbreakdown.app/fdx-to-pdf
+- 1/8 页与拆场方法论：https://scriptbreakdown.app/methodology
+- 顺场表与排期生成器：https://scriptbreakdown.app/shooting-schedule-generator
+- 15 部门剧本拆场表：https://scriptbreakdown.app/script-breakdown-sheet
+- 通告单生成器：https://scriptbreakdown.app/call-sheet-generator
+- 拆场样张：https://scriptbreakdown.app/sample-breakdown
+- 剧本格式化工具：https://scriptbreakdown.app/script-formatter
+- 联系邮箱：support@scriptbreakdown.app
+<!-- BRAND:END:llms-full-maintainer-zh -->

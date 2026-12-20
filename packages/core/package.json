@@ -1,0 +1,53 @@
+{
+  "name": "@screenplay-kit/core",
+  "version": "0.1.0",
+  "description": "Deterministic screenplay parser (.fdx, .fountain, .pdf, .txt), PDF↔FDX/Fountain/Courier-PDF converter, Hollywood 1/8th-page engine, 4-color stripboard & Cast DOOD scheduler, and safe FDX <TagData> reader/writer.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "keywords": [
+    "screenplay",
+    "fdx",
+    "fountain",
+    "final-draft",
+    "pdf-to-fdx",
+    "fdx-to-pdf",
+    "script-breakdown",
+    "stripboard",
+    "dood",
+    "day-out-of-days",
+    "filmmaking"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bozhouDev/screenplay-kit.git",
+    "directory": "packages/core"
+  },
+  "homepage": "https://bozhoudev.github.io/screenplay-kit/en/",
+  "dependencies": {
+    "@screenplay-kit/schema": "workspace:*",
+    "pdf-lib": "^1.17.1",
+    "unpdf": "^3.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.4"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  }
+}

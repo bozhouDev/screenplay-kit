@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+site/dist/
+*.tsbuildinfo
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+
+# Test coverage
+coverage/
+
+# Temporary / local benchmark external corpora (BYO copyrighted scripts must NEVER be committed)
+benchmarks/byo/
+benchmarks/local/
+*.tmp
+
+# Internal local launch playbooks (kept local, never published to public OSS repo)
+docs/launch/

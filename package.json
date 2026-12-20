@@ -1,0 +1,45 @@
+{
+  "name": "screenplay-kit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Deterministic screenplay parser, PDF↔FDX/Fountain converter, 1/8th-page calculator, 4-color stripboard & Cast DOOD engine, Open Script Breakdown Standard (OSBS v1.0), CLI, and MCP server.",
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@10.33.2",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bozhouDev/screenplay-kit.git"
+  },
+  "homepage": "https://bozhoudev.github.io/screenplay-kit",
+  "bugs": {
+    "url": "https://github.com/bozhouDev/screenplay-kit/issues"
+  },
+  "keywords": [
+    "screenplay",
+    "fdx",
+    "fountain",
+    "final-draft",
+    "script-breakdown",
+    "stripboard",
+    "dood",
+    "day-out-of-days",
+    "filmmaking",
+    "pre-production",
+    "mcp"
+  ],
+  "scripts": {
+    "sync:brand": "node scripts/sync-brand.mjs",
+    "build": "pnpm --filter './packages/*' build",
+    "test": "pnpm --filter './packages/*' test",
+    "typecheck": "pnpm --filter './packages/*' typecheck",
+    "bench": "node benchmarks/score.mjs",
+    "site:build": "pnpm --dir site build"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.4"
+  }
+}

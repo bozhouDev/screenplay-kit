@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bozhoudev.github.io/screenplay-kit/schemas/stripboard.schema.json",
+  "title": "Open Script Breakdown Standard (OSBS v1.0) — 4-Color Stripboard",
+  "description": "Standard JSON schema for a 4-color film shooting schedule stripboard, including shoot days, banners, company moves, day metrics, and 12-hour turnaround alerts.",
+  "type": "object",
+  "required": ["strategy", "days"],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "title": { "type": "string" },
+    "strategy": {
+      "type": "string",
+      "enum": ["fewest_moves", "cast_friendly", "daylight_first"]
+    },
+    "colorPalette": {
+      "type": "string",
+      "enum": ["osbs", "mms"],
+      "description": "osbs = standard OSBS 4-color palette; mms = Movie Magic Scheduling classic green/blue swap for nights."
+    },
+    "days": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["dayNumber", "label", "sceneNumbers"],
+        "properties": {
+          "dayNumber": { "type": "integer", "minimum": 1 },
+          "label": { "type": "string" },
+          "sceneNumbers": {
+            "type": "array",
+            "items": { "type": "integer", "minimum": 1 }
+          }
+        }
+      }
+    },
+    "strips": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["sceneNumber", "slugline", "stripType", "eighths", "location"],
+        "properties": {
+          "sceneNumber": { "type": "integer", "minimum": 1 },
+          "sceneNumberLabel": { "type": "string" },
+          "slugline": { "type": "string" },
+          "stripType": {
+            "type": "string",
+            "enum": ["int-day", "ext-day", "int-night", "ext-night"]
+          },
+          "eighths": { "type": "integer", "minimum": 1 },
+          "location": { "type": "string" },
+          "primaryLocation": { "type": "string" },
+          "castIds": {
+            "type": "array",
+            "items": { "type": "integer", "minimum": 1 }
+          }
+        }
+      }
+    },
+    "banners": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "dayNumber", "afterIndex", "label", "kind"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "dayNumber": { "type": "integer", "minimum": 1 },
+          "afterIndex": { "type": "integer", "minimum": 0 },
+          "label": { "type": "string" },
+          "kind": { "type": "string", "enum": ["move", "meal", "dayoff", "note"] }
+        }
+      }
+    },
+    "totalCompanyMoves": { "type": "integer", "minimum": 0 },
+    "turnaroundAlerts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["fromDay", "toDay", "message"],
+        "properties": {
+          "fromDay": { "type": "integer", "minimum": 1 },
+          "toDay": { "type": "integer", "minimum": 1 },
+          "displayFromDay": { "type": "integer", "minimum": 1 },
+          "displayToDay": { "type": "integer", "minimum": 1 },
+          "message": { "type": "string" }
+        }
+      }
+    },
+    "dayMetrics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "dayNumber",
+          "sceneCount",
+          "totalEighths",
+          "overloaded",
+          "companyMoves",
+          "hasNight",
+          "hasDay",
+          "hasExt",
+          "hasIntCover"
+        ],
+        "properties": {
+          "dayNumber": { "type": "integer", "minimum": 1 },
+          "displayDayNumber": { "type": "integer", "minimum": 1 },
+          "sceneCount": { "type": "integer", "minimum": 0 },
+          "totalEighths": { "type": "integer", "minimum": 0 },
+          "overloaded": { "type": "boolean" },
+          "companyMoves": { "type": "integer", "minimum": 0 },
+          "hasNight": { "type": "boolean" },
+          "hasDay": { "type": "boolean" },
+          "hasExt": { "type": "boolean" },
+          "hasIntCover": { "type": "boolean" }
+        }
+      }
+    }
+  }
+}

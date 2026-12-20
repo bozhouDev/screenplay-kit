@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "screenplay-kit": {
+      "command": "npx",
+      "args": ["-y", "@screenplay-kit/mcp"],
+      "env": {}
+    }
+  }
+}

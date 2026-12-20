@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bozhoudev.github.io/screenplay-kit/schemas/dood.schema.json",
+  "title": "Open Script Breakdown Standard (OSBS v1.0) — Cast Day-Out-of-Days (DOOD)",
+  "description": "Standard JSON schema for a film production Cast Day-Out-of-Days (DOOD) matrix using SW/W/H/WF/SWF/OFF status codes.",
+  "type": "object",
+  "required": ["totalDays", "displayDayCount", "dayColumns", "rows"],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "title": { "type": "string" },
+    "totalDays": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Active shooting day count (excluding off days)."
+    },
+    "displayDayCount": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Total schedule columns including preserved DAY OFF entries."
+    },
+    "dayColumns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["displayDay", "activeDay", "isOffDay", "label"],
+        "properties": {
+          "displayDay": { "type": "integer", "minimum": 1 },
+          "activeDay": { "type": ["integer", "null"], "minimum": 1 },
+          "isOffDay": { "type": "boolean" },
+          "label": { "type": "string" }
+        }
+      }
+    },
+    "rows": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/DoodRow"
+      }
+    },
+    "totalCastWorkDays": { "type": "integer", "minimum": 0 },
+    "totalHoldDays": { "type": "integer", "minimum": 0 }
+  },
+  "$defs": {
+    "DoodDayCode": {
+      "type": "string",
+      "enum": ["SW", "W", "H", "WF", "SWF", "OFF", ""]
+    },
+    "DoodRow": {
+      "type": "object",
+      "required": [
+        "castId",
+        "character",
+        "sceneNumbers",
+        "dayCodes",
+        "displayStatuses",
+        "displayDayCodes",
+        "workDays",
+        "holdDays",
+        "totalDays"
+      ],
+      "properties": {
+        "castId": { "type": "integer", "minimum": 1 },
+        "character": { "type": "string", "minLength": 1 },
+        "sceneNumbers": {
+          "type": "array",
+          "items": { "type": "integer", "minimum": 1 }
+        },
+        "sceneLabels": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "dayCodes": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "enum": ["SW", "W", "H", "WF", "SWF", ""]
+          }
+        },
+        "displayStatuses": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/DoodDayCode" }
+        },
+        "displayDayCodes": {
+          "type": "object",
+          "additionalProperties": { "$ref": "#/$defs/DoodDayCode" }
+        },
+        "workDays": { "type": "integer", "minimum": 0 },
+        "holdDays": { "type": "integer", "minimum": 0 },
+        "totalDays": { "type": "integer", "minimum": 0 }
+      }
+    }
+  }
+}
