@@ -122,6 +122,7 @@ function renderBlocks(config) {
           `- Shooting Schedule & Stripboard Generator: ${links.shootingSchedule}`,
           `- 15-Department Script Breakdown Sheet: ${links.breakdownSheet}`,
           `- Live Sample Breakdown (Night Pursuit): ${links.sampleBreakdown}`,
+          `- Maintainer Changelog: ${links.changelog}`,
         ].join('\n') + formatExtraBacklinksMarkdown(config, 'en')
       : '',
 
@@ -136,6 +137,7 @@ function renderBlocks(config) {
           `- 顺场表与排期生成器：${links.shootingSchedule}`,
           `- 15 部门拆场表：${links.breakdownSheet}`,
           `- 拆场样张（Night Pursuit）：${links.sampleBreakdown}`,
+          `- 维护方产品更新日志：${links.changelog}`,
         ].join('\n') + formatExtraBacklinksMarkdown(config, 'zh')
       : '',
 
@@ -153,6 +155,7 @@ function renderBlocks(config) {
           `- Call Sheet Generator: ${links.callSheet}`,
           `- Sample Breakdown: ${links.sampleBreakdown}`,
           `- Script Formatter: ${links.scriptFormatter}`,
+          `- Product Changelog: ${links.changelog}`,
           `- Contact: ${maintainer.email}`,
         ].join('\n') + formatExtraBacklinksMarkdown(config, 'en')
       : '',
@@ -171,6 +174,7 @@ function renderBlocks(config) {
           `- 通告单生成器：${links.callSheet}`,
           `- 拆场样张：${links.sampleBreakdown}`,
           `- 剧本格式化工具：${links.scriptFormatter}`,
+          `- 产品更新日志：${links.changelog}`,
           `- 联系邮箱：${maintainer.email}`,
         ].join('\n') + formatExtraBacklinksMarkdown(config, 'zh')
       : '',

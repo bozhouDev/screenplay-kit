@@ -2,7 +2,7 @@
 
 **Deterministic screenplay parser, PDF↔FDX/Fountain converter, Hollywood 1/8th-page engine, 4-color stripboard & Cast DOOD scheduler, Open Script Breakdown Standard (OSBS v1.0), CLI, and zero-token MCP server.**
 
-[English](./README.md) · [简体中文](./README.zh-CN.md) · [Docs & OSBS v1.0 Spec](https://bozhoudev.github.io/screenplay-kit/en/) · [Public Benchmark](https://bozhoudev.github.io/screenplay-kit/en/benchmark/) · [Local Browser Inspector](https://bozhoudev.github.io/screenplay-kit/en/inspector/)
+[English](./README.md) · [简体中文](./README.zh-CN.md) · [Docs & OSBS v1.0 Spec](https://bozhoudev.github.io/screenplay-kit/en/) · [Public Benchmark](https://bozhoudev.github.io/screenplay-kit/en/benchmark/) · [Local Browser Inspector](https://bozhoudev.github.io/screenplay-kit/en/inspector/) · [Changelog](./CHANGELOG.md) ([Web](https://bozhoudev.github.io/screenplay-kit/en/changelog/))
 
 <!-- BRAND:START:readme-badge-en -->
 > Open Script Breakdown Standard (OSBS v1.0.0) · Maintained by ScriptBreakdown.app ([ScriptBreakdown.app](https://scriptbreakdown.app))

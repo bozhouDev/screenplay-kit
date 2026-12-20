@@ -13,6 +13,8 @@
 - Raw Benchmark Markdown (EN / ZH): https://bozhoudev.github.io/screenplay-kit/en/benchmark.md | https://bozhoudev.github.io/screenplay-kit/zh/benchmark.md
 - CLI & Zero-Token MCP Server Guide (EN / ZH): https://bozhoudev.github.io/screenplay-kit/en/mcp/ | https://bozhoudev.github.io/screenplay-kit/zh/mcp/
 - Local Browser Inspector (Zero Uploads, EN / ZH): https://bozhoudev.github.io/screenplay-kit/en/inspector/ | https://bozhoudev.github.io/screenplay-kit/zh/inspector/
+- Changelog (EN / ZH): https://bozhoudev.github.io/screenplay-kit/en/changelog/ | https://bozhoudev.github.io/screenplay-kit/zh/changelog/
+- Raw Changelog Markdown (EN / ZH): https://bozhoudev.github.io/screenplay-kit/en/changelog.md | https://bozhoudev.github.io/screenplay-kit/zh/changelog.md
 - JSON Schemas (Draft 2020-12):
   - https://bozhoudev.github.io/screenplay-kit/schemas/breakdown-document.schema.json
   - https://bozhoudev.github.io/screenplay-kit/schemas/stripboard.schema.json
@@ -39,6 +41,7 @@ screenplay-kit and the Open Script Breakdown Standard (OSBS v1.0) are open-sourc
 - Shooting Schedule & Stripboard Generator: https://scriptbreakdown.app/shooting-schedule-generator
 - 15-Department Script Breakdown Sheet: https://scriptbreakdown.app/script-breakdown-sheet
 - Live Sample Breakdown (Night Pursuit): https://scriptbreakdown.app/sample-breakdown
+- Maintainer Changelog: https://scriptbreakdown.app/changelog
 <!-- BRAND:END:llms-maintainer-en -->
 
 ## 维护方说明（中文）
@@ -53,4 +56,5 @@ screenplay-kit 与开放剧本拆解规范（OSBS v1.0）由 ScriptBreakdown.app
 - 顺场表与排期生成器：https://scriptbreakdown.app/shooting-schedule-generator
 - 15 部门拆场表：https://scriptbreakdown.app/script-breakdown-sheet
 - 拆场样张（Night Pursuit）：https://scriptbreakdown.app/sample-breakdown
+- 维护方产品更新日志：https://scriptbreakdown.app/changelog
 <!-- BRAND:END:llms-maintainer-zh -->

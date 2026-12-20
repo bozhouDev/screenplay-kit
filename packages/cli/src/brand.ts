@@ -51,6 +51,7 @@ export interface BrandConfig {
     callSheet: string;
     sampleBreakdown: string;
     scriptFormatter: string;
+    changelog?: string;
   };
   placements: {
     readme: boolean;
@@ -134,6 +135,7 @@ const FALLBACK_BRAND_CONFIG: BrandConfig = {
     callSheet: 'https://scriptbreakdown.app/call-sheet-generator',
     sampleBreakdown: 'https://scriptbreakdown.app/sample-breakdown',
     scriptFormatter: 'https://scriptbreakdown.app/script-formatter',
+    changelog: 'https://scriptbreakdown.app/changelog',
   },
   placements: {
     readme: true,

@@ -14,6 +14,7 @@ import { renderSpecMarkdown, renderSpecPage } from '../src/pages/spec.mjs';
 import { renderBenchmarkMarkdown, renderBenchmarkPage } from '../src/pages/benchmark.mjs';
 import { renderMcpMarkdown, renderMcpPage } from '../src/pages/mcp.mjs';
 import { renderInspectorPage } from '../src/pages/inspector.mjs';
+import { renderChangelogMarkdown, renderChangelogPage } from '../src/pages/changelog.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -227,6 +228,7 @@ function buildSitemapXml(brand) {
     { en: '/en/benchmark/', zh: '/zh/benchmark/', priority: '0.9' },
     { en: '/en/mcp/', zh: '/zh/mcp/', priority: '0.9' },
     { en: '/en/inspector/', zh: '/zh/inspector/', priority: '0.85' },
+    { en: '/en/changelog/', zh: '/zh/changelog/', priority: '0.8' },
   ];
   const today = new Date().toISOString().slice(0, 10);
 
@@ -358,6 +360,9 @@ function main() {
   htmlFiles.push(writeOut('en/inspector/index.html', renderInspectorPage({ brand, lang: 'en', presets })));
   htmlFiles.push(writeOut('zh/inspector/index.html', renderInspectorPage({ brand, lang: 'zh', presets })));
 
+  htmlFiles.push(writeOut('en/changelog/index.html', renderChangelogPage({ brand, lang: 'en' })));
+  htmlFiles.push(writeOut('zh/changelog/index.html', renderChangelogPage({ brand, lang: 'zh' })));
+
   // 2. GEO Markdown mirrors
   const geoFiles = [];
   geoFiles.push(writeOut('en/spec.md', renderSpecMarkdown({ brand, lang: 'en' })));
@@ -366,6 +371,8 @@ function main() {
   geoFiles.push(writeOut('zh/benchmark.md', renderBenchmarkMarkdown({ brand, lang: 'zh', bench })));
   geoFiles.push(writeOut('en/mcp.md', renderMcpMarkdown({ brand, lang: 'en', cliMcp })));
   geoFiles.push(writeOut('zh/mcp.md', renderMcpMarkdown({ brand, lang: 'zh', cliMcp })));
+  geoFiles.push(writeOut('en/changelog.md', renderChangelogMarkdown({ brand, lang: 'en' })));
+  geoFiles.push(writeOut('zh/changelog.md', renderChangelogMarkdown({ brand, lang: 'zh' })));
 
   // 3. sitemap.xml, robots.txt, .nojekyll
   geoFiles.push(writeOut('sitemap.xml', buildSitemapXml(brand)));

@@ -38,7 +38,7 @@ export function renderLayout({
   brand,
   lang,
   routeDir,
-  sectionKey, // 'home' | 'spec' | 'benchmark' | 'mcp' | 'inspector'
+  sectionKey, // 'home' | 'spec' | 'benchmark' | 'mcp' | 'inspector' | 'changelog'
   canonicalRoute,
   enRoute,
   zhRoute,
@@ -63,6 +63,7 @@ export function renderLayout({
     { key: 'benchmark', href: `${prefix}${isZh ? 'zh' : 'en'}/benchmark/`, label: isZh ? '公开评测' : 'Benchmark' },
     { key: 'mcp', href: `${prefix}${isZh ? 'zh' : 'en'}/mcp/`, label: isZh ? 'CLI 与 MCP' : 'CLI & MCP' },
     { key: 'inspector', href: `${prefix}${isZh ? 'zh' : 'en'}/inspector/`, label: isZh ? '本地校验台' : 'Local Inspector' },
+    { key: 'changelog', href: `${prefix}${isZh ? 'zh' : 'en'}/changelog/`, label: isZh ? '更新日志' : 'Changelog' },
   ];
 
   const altLangHref = isZh
@@ -94,6 +95,7 @@ export function renderLayout({
         <ul>
           <li><a href="${escapeHtml(links.home)}" rel="${escapeHtml(relAttr)}">${escapeHtml(labels.home)}</a></li>
           <li><a href="${escapeHtml(links.methodology)}" rel="${escapeHtml(relAttr)}">${escapeHtml(labels.methodology)}</a></li>
+          <li><a href="${escapeHtml(links.changelog)}" rel="${escapeHtml(relAttr)}">${escapeHtml(labels.changelog)}</a></li>
           ${extraBacklinksHtml}
         </ul>
       </div>`
@@ -166,6 +168,7 @@ export function renderLayout({
             <li><a href="${prefix}${isZh ? 'zh' : 'en'}/benchmark/">${isZh ? '公开评测基准' : 'Public Benchmark'}</a></li>
             <li><a href="${prefix}${isZh ? 'zh' : 'en'}/mcp/">${isZh ? 'CLI 与 MCP Server' : 'CLI &amp; MCP Server'}</a></li>
             <li><a href="${prefix}${isZh ? 'zh' : 'en'}/inspector/">${isZh ? '浏览器本地校验台' : 'Local Browser Inspector'}</a></li>
+            <li><a href="${prefix}${isZh ? 'zh' : 'en'}/changelog/">${isZh ? '更新日志（Changelog）' : 'Changelog'}</a></li>
           </ul>
         </div>
         <div>
@@ -175,7 +178,7 @@ export function renderLayout({
             <li><a href="${prefix}schemas/stripboard.schema.json">stripboard.schema.json</a></li>
             <li><a href="${prefix}schemas/dood.schema.json">dood.schema.json</a></li>
             <li><a href="${prefix}llms.txt">llms.txt</a> · <a href="${prefix}llms-full.txt">llms-full.txt</a></li>
-            <li><a href="${prefix}${isZh ? 'zh' : 'en'}/spec.md">spec.md</a> · <a href="${prefix}${isZh ? 'zh' : 'en'}/benchmark.md">benchmark.md</a> · <a href="${prefix}${isZh ? 'zh' : 'en'}/mcp.md">mcp.md</a></li>
+            <li><a href="${prefix}${isZh ? 'zh' : 'en'}/spec.md">spec.md</a> · <a href="${prefix}${isZh ? 'zh' : 'en'}/benchmark.md">benchmark.md</a> · <a href="${prefix}${isZh ? 'zh' : 'en'}/mcp.md">mcp.md</a> · <a href="${prefix}${isZh ? 'zh' : 'en'}/changelog.md">changelog.md</a></li>
           </ul>
         </div>
         ${footerMaintainerCol}

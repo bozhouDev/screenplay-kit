@@ -8,6 +8,7 @@
 - **License**: MIT
 - **Repository**: https://github.com/bozhouDev/screenplay-kit
 - **Static Documentation, Open Spec & Local Inspector**: https://bozhoudev.github.io/screenplay-kit/en/ (English) | https://bozhoudev.github.io/screenplay-kit/zh/ (Chinese)
+- **Changelog**: https://bozhoudev.github.io/screenplay-kit/en/changelog/ (English) | https://bozhoudev.github.io/screenplay-kit/zh/changelog/ (Chinese) | `CHANGELOG.md`
 - **Runtime**: Node.js >= 20, TypeScript ESM, 100% local deterministic execution, zero LLM/AI API calls.
 - **Boundary**: `screenplay-kit` intentionally implements only deterministic pre-production algorithms (parsing, format conversion, 1/8th-page timing, 4-color stripboards, Cast DOOD, OSBS v1.0 validation). AI-driven 15-department semantic breakdown tagging, excluded-dialogue audits, E&O clearance review, and formatted multi-sheet crew Excel/PDF delivery packs live outside this repo at `ScriptBreakdown.app`.
 
@@ -102,6 +103,7 @@ screenplay-kit and the Open Script Breakdown Standard (OSBS v1.0) are open-sourc
 - Call Sheet Generator: https://scriptbreakdown.app/call-sheet-generator
 - Sample Breakdown: https://scriptbreakdown.app/sample-breakdown
 - Script Formatter: https://scriptbreakdown.app/script-formatter
+- Product Changelog: https://scriptbreakdown.app/changelog
 - Contact: support@scriptbreakdown.app
 <!-- BRAND:END:llms-full-maintainer-en -->
 
@@ -120,5 +122,6 @@ screenplay-kit 与开放剧本拆解规范（OSBS v1.0）由 ScriptBreakdown.app
 - 通告单生成器：https://scriptbreakdown.app/call-sheet-generator
 - 拆场样张：https://scriptbreakdown.app/sample-breakdown
 - 剧本格式化工具：https://scriptbreakdown.app/script-formatter
+- 产品更新日志：https://scriptbreakdown.app/changelog
 - 联系邮箱：support@scriptbreakdown.app
 <!-- BRAND:END:llms-full-maintainer-zh -->

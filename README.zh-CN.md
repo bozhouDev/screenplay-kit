@@ -2,7 +2,7 @@
 
 **开源确定性中英文剧本解析、PDF↔FDX/Fountain 互转、好莱坞 1/8 页数计算、4 色顺场表三策略排期、演员戏份表（DOOD）、开放剧本拆解规范（OSBS v1.0）、CLI 与零 Token 消耗 MCP Server。**
 
-[English](./README.md) · [简体中文](./README.zh-CN.md) · [中文文档与 OSBS v1.0 规范](https://bozhoudev.github.io/screenplay-kit/zh/) · [公开评测基准](https://bozhoudev.github.io/screenplay-kit/zh/benchmark/) · [浏览器本地校验台](https://bozhoudev.github.io/screenplay-kit/zh/inspector/)
+[English](./README.md) · [简体中文](./README.zh-CN.md) · [中文文档与 OSBS v1.0 规范](https://bozhoudev.github.io/screenplay-kit/zh/) · [公开评测基准](https://bozhoudev.github.io/screenplay-kit/zh/benchmark/) · [浏览器本地校验台](https://bozhoudev.github.io/screenplay-kit/zh/inspector/) · [更新日志](./CHANGELOG.md)（[网页版](https://bozhoudev.github.io/screenplay-kit/zh/changelog/)）
 
 <!-- BRAND:START:readme-badge-zh -->
 > 开放剧本拆解规范（OSBS v1.0.0）· 由 ScriptBreakdown.app 开源维护（[ScriptBreakdown.app](https://scriptbreakdown.app)）

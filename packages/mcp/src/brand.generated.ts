@@ -54,7 +54,8 @@ export const BRAND_CONFIG = {
     "breakdownSheet": "https://scriptbreakdown.app/script-breakdown-sheet",
     "callSheet": "https://scriptbreakdown.app/call-sheet-generator",
     "sampleBreakdown": "https://scriptbreakdown.app/sample-breakdown",
-    "scriptFormatter": "https://scriptbreakdown.app/script-formatter"
+    "scriptFormatter": "https://scriptbreakdown.app/script-formatter",
+    "changelog": "https://scriptbreakdown.app/changelog"
   },
   "linkLabels": {
     "en": {
@@ -66,7 +67,8 @@ export const BRAND_CONFIG = {
       "breakdownSheet": "15-Department Script Breakdown Sheet",
       "callSheet": "Call Sheet Generator",
       "sampleBreakdown": "Live Sample Breakdown (Night Pursuit)",
-      "scriptFormatter": "Screenplay Formatter"
+      "scriptFormatter": "Screenplay Formatter",
+      "changelog": "ScriptBreakdown.app Changelog"
     },
     "zh": {
       "home": "ScriptBreakdown.app 官网",
@@ -77,7 +79,8 @@ export const BRAND_CONFIG = {
       "breakdownSheet": "15 部门剧本拆场表",
       "callSheet": "通告单（Call Sheet）生成器",
       "sampleBreakdown": "完整拆场样张（Night Pursuit）",
-      "scriptFormatter": "标准剧本格式化工具"
+      "scriptFormatter": "标准剧本格式化工具",
+      "changelog": "ScriptBreakdown.app 更新日志"
     }
   },
   "placements": {
