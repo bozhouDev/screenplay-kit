@@ -1,5 +1,7 @@
 # Screenplay Kit（`screenplay-kit`）
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bozhoudev-screenplay-kit-f12df134/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bozhoudev-screenplay-kit-f12df134)
+
 **开源确定性中英文剧本解析、PDF↔FDX/Fountain 互转、好莱坞 1/8 页数计算、4 色顺场表三策略排期、演员戏份表（DOOD）、开放剧本拆解规范（OSBS v1.0）、CLI 与零 Token 消耗 MCP Server。**
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · [中文文档与 OSBS v1.0 规范](https://bozhoudev.github.io/screenplay-kit/zh/) · [公开评测基准](https://bozhoudev.github.io/screenplay-kit/zh/benchmark/) · [浏览器本地校验台](https://bozhoudev.github.io/screenplay-kit/zh/inspector/)
