@@ -1,5 +1,6 @@
 {
   "name": "@screenplay-kit/mcp",
+  "mcpName": "io.github.bozhouDev/screenplay-kit",
   "version": "0.1.0",
   "description": "Zero-AI-cost deterministic Model Context Protocol (MCP) server for parsing .fdx/.fountain/.pdf/.txt screenplays, format conversion, Hollywood 1/8th-page math, shoot reports, 4-color stripboards, Cast DOOD, and OSBS v1.0 validation.",
   "license": "MIT",
@@ -39,6 +40,16 @@
     "directory": "packages/mcp"
   },
   "homepage": "https://bozhoudev.github.io/screenplay-kit/en/mcp/",
+  "bugs": {
+    "url": "https://github.com/bozhouDev/screenplay-kit/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.12.1",
     "@screenplay-kit/core": "workspace:*",

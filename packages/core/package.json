@@ -35,6 +35,16 @@
     "directory": "packages/core"
   },
   "homepage": "https://bozhoudev.github.io/screenplay-kit/en/",
+  "bugs": {
+    "url": "https://github.com/bozhouDev/screenplay-kit/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
   "dependencies": {
     "@screenplay-kit/schema": "workspace:*",
     "pdf-lib": "^1.17.1",
